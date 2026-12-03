@@ -47,9 +47,9 @@ Private or client work, so the code is not public. Demos available on request.
 </p>
 
 ## Small web tools
-- [Dynamic link generator](https://github.com/mazenghannam16/htmlgenertaor): Arabic web tool that turns a list of links into URLs
+- [Dynamic link generator](https://github.com/mazenghannam16/htmlgenertaor): Arabic web tool that generates URLs from the links you enter
 - [Image-link extractor](https://github.com/mazenghannam16/iframe_code): Arabic web tool that extracts image links and names from HTML
-- [Image analysis experiment](https://github.com/mazenghannam16/mazen-ai-studioo): React and TypeScript app that sends images to Gemini
+- [Image analysis experiment](https://github.com/mazenghannam16/mazen-ai-studioo): React and TypeScript app that turns an image into an AI prompt with Gemini
 
 ## Work with me
 - Freelance profile: [Mostaql](https://mostaql.com/u/mazen_ghannam)
